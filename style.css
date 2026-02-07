@@ -1,0 +1,199 @@
+*{
+    padding: 0;
+    margin: 0;
+
+
+ 
+ 
+}
+.clock{
+    width: 26vw;
+    height:26vw;
+ border: 5px solid rgba(128, 128, 128, 0.863);
+    margin: auto;
+    border-radius:60vw;
+    margin-top: 20px;
+    position: absolute;
+    top: 0;
+    left: 36vw;
+
+
+   
+
+  
+}
+.box1{
+    position: absolute;
+    left:20vw;
+    top: 3vw;
+    font-weight: 900;
+    font-size: 3vw;
+  
+ 
+}
+.box2{
+    position: absolute;
+    left: 22vw;
+    top:8vw;
+    font-weight: 900;
+    font-size: 3vw;
+
+
+
+}
+
+.box3{
+    position: absolute;
+    left: 21vw;
+    top:11vw;
+    font-weight: 900;
+    font-size: 7vw;
+
+
+
+}
+
+.box4{
+    position: absolute;
+    left: 20vw;
+    top:19vw;
+    font-weight: 900;
+    font-size: 3vw;
+
+}
+
+.box5{
+    position: absolute;
+    left: 16vw;
+    top:21vw;
+    font-weight: 900;
+    font-size: 3vw;
+
+}
+
+.box6{
+    position: absolute;
+    left: 10vw;
+    top:19vw;
+    font-weight: 900;
+    font-size: 7vw;
+ 
+
+
+}
+
+.box7{
+    position: absolute;
+    left:7vw;
+    top:21vw;
+    font-weight: 900;
+    font-size: 3vw;
+
+
+
+}
+
+.box8{
+    position: absolute;
+    left: 4vw;
+    top:18vw;
+    font-weight: 900;
+    font-size: 3vw;
+  
+
+}
+
+.box9{
+    position: absolute;
+    left: 2vw;
+    top:10vw;
+    font-weight: 900;
+    font-size: 7vw;
+
+
+
+}
+
+.box10{
+    position: absolute;
+    left: 2vw;
+    top:7vw;
+    font-weight: 900;
+    font-size: 3vw;
+ 
+
+
+}
+
+.box11{
+    position: absolute;
+    left: 4vw;
+    top:3vw;
+    font-weight: 900;
+    font-size: 3vw;
+
+
+
+}
+
+.box12{
+    position: absolute;
+    left:9vw;
+    top:-1vw;
+    font-weight: 900;
+    font-size: 7vw;
+
+}
+.point{
+    width: 1vw;
+    height: 1vw;
+border: 3px solid rgb(3, 3, 3);
+background-color:black;
+    position: absolute;
+    border-radius: 10px;
+    left: 12vw;
+    top: 14vw;
+}
+.kante{
+    width: 1vw;
+    height: 9vw;
+background-color:black;
+    position: absolute;
+
+    left: 12vw;
+    top: 6vw;
+}
+
+.kante2{
+    width: 10vw;
+    height: 1vw;
+background-color:black;
+
+    position: absolute;
+
+    left: 12vw;
+    top: 15vw;
+}
+.kante3{
+  width: 1px;
+  height: 15vw;
+    background-color:black;
+
+    position: absolute;
+
+    left: 12vw;
+    top: 10vw;
+ /* transform: rotate(30deg); */
+ animation-name: clock;
+ animation-duration: 2s;
+ animation-timing-function: ease-in-out;
+ animation-iteration-count: infinite;
+
+}
+@keyframes clock{
+    0%{
+ transform: rotate(45deg);
+
+    }
+}
+
