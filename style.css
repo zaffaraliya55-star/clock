@@ -182,18 +182,19 @@ background-color:black;
     position: absolute;
 
     left: 12vw;
-    top: 10vw;
+    top: 8vw;
  /* transform: rotate(30deg); */
  animation-name: clock;
- animation-duration: 2s;
+ animation-duration: 60s;
  animation-timing-function: ease-in-out;
  animation-iteration-count: infinite;
 
 }
 @keyframes clock{
     0%{
- transform: rotate(45deg);
+ transform: rotate(306deg);
 
     }
 }
+
 
